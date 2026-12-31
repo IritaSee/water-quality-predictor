@@ -1,0 +1,18 @@
+TensorFlow 2.18.1 | GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-12-31 11:07:39.373953: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M3 Pro
+2026-12-31 11:07:39.374052: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 18.00 GB
+2026-12-31 11:07:39.374061: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 6.66 GB
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798690059.374506 2029730 pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+I0000 00:00:1798690059.374957 2029730 pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+2026-12-31 11:07:40.303675: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+2026-12-31 11:07:58.316538: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+2026-12-31 11:08:15.728985: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+2026-12-31 11:08:50.441313: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+2026-12-31 11:10:03.484612: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+2026-12-31 11:12:24.657489: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+[  488s] DeepMLP       acak=0.523 daerah_baru=0.378
+2026-12-31 11:17:33.864380: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+[ 1225s] ResNet        acak=0.514 daerah_baru=0.378
+2026-12-31 11:34:11.681684: I tensorflow/core/framework/local_rendezvous.cc:405] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+[ 2482s] FTTransformer acak=0.513 daerah_baru=0.343
