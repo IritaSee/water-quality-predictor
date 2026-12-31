@@ -26,3 +26,23 @@ Uji acak terlihat lumayan, tetapi pada provinsi/periode yang tidak dilatih perfo
 Model ini BELUM layak dipakai nelayan. Uji acak kemungkinan terbantu karena model mengenali daerah asal data.
 Data berasal dari air sungai (sedikit danau); tidak berlaku untuk air laut.
 Model tidak dioptimasi (parameter default).
+
+## Deep learning
+
+`deep.py` (PyTorch, CPU, 5x5 CV). Balanced accuracy, belum di-tuning:
+
+| Model | Kelas 2 acak | Kelas 2 daerah baru | Kelas 3 acak | Kelas 3 daerah baru |
+|---|---|---|---|---|
+| DeepMLP | 69,4 | 59,4 | 70,6 | 49,9 |
+| ResNet | 69,7 | 60,6 | 71,6 | 51,6 |
+| FT-Transformer | 70,3 | 59,2 | 72,3 | 53,6 |
+| Gradient Boosting (`latih.py`) | 74,0 | 61,1 | 83,2 | 51,9 |
+
+Kesimpulan: deep learning belum mengalahkan Gradient Boosting pada uji acak.
+
+### TensorFlow di Mac (Apple Silicon, GPU Metal)
+
+    bash run_mac.sh            # latih di GPU lalu di CPU sebagai pembanding
+    bash run_mac.sh --ulang 5  # 5x5 CV seperti latih.py (lebih lama)
+
+Default `deep_tf.py` memakai 1x 5-fold, jadi angkanya tidak persis sebanding dengan tabel di atas.
