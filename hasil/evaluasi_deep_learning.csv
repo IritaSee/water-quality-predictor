@@ -1,0 +1,4 @@
+model,acak,daerah_baru
+DeepMLP,0.522,0.378
+ResNet,0.518,0.381
+FTTransformer,0.518,0.347

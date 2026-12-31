@@ -13,6 +13,9 @@ Server menerima pH, suhu, dan EC dari node perahu, lalu menandai kondisi yang ti
 `python latih_kualitas.py` -> `model_kualitas.joblib`. Kelas baik / cukup / buruk dari pH, TDS, suhu.
 Label dari hasil lab data publik air sungai (`data/data_berlabel_lab.csv`), karena data alat belum punya hasil lab.
 Hasil ditandai "tidak bisa dipercaya" kalau input di luar rentang data latih. Air laut tidak dinilai.
+Deep learning (pembanding, belum mengalahkan Gradient Boosting di uji acak): `bash run_mac.sh`,
+hasil di `hasil/evaluasi_deep_learning.csv`. Tidak dipakai server.
+
 Prediksi ada tidaknya ikan menyusul setelah data tangkapan ada.
 
 ## Refit dengan data baru
