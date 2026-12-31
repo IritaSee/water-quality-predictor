@@ -1,0 +1,5 @@
+model,acak,daerah_baru
+Gradient Boosting,0.594,0.336
+Random Forest,0.544,0.353
+Extra Trees,0.52,0.371
+Tebak mayoritas,0.333,0.333

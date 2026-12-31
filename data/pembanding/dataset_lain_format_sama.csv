@@ -1,0 +1,926 @@
+waktu_pc,sesi,media,ulangan,data_ke,seq,ms,suhu_raw_c,suhu_c,ph_mv,ph_sd_mv,ph,tds_mv,tds_sd_mv,ec_mentah_us,ec25_us,tds_ppm,inv_t,inv_ph,inv_ec,ph_stuck,tds_over,tds_sat,ref_suhu_c,ref_ph,ref_ec_us,lokasi,catatan
+,,,,,,,,30.1,,,7.8,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,26.7,,,7.6,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,29.6,,,8.0,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,29.8,,,7.3,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.8,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,26.2,,,8.1,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,27.7,,,7.6,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,7.4,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.8,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,26.1,,,7.6,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,24.3,,,6.8,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,26.1,,,7.6,,,,,108.2,,,,,,,,,,,jatim_2021
+,,,,,,,,26.1,,,6.8,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.0,,,7.6,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.5,,,7.7,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,7.8,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,7.2,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,25.8,,,7.4,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.0,,,7.1,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.0,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,8.0,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,26.8,,,7.2,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,7.6,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.2,,,,,277.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.6,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.0,,,7.2,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.0,,,7.7,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.2,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.6,,,7.7,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.2,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,6.8,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,7.6,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.3,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.1,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.8,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.1,,,,,107.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.8,,,7.6,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,7.5,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.7,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.5,,,7.6,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,7.6,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,6.9,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,6.8,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,26.9,,,6.6,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,6.9,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.6,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.5,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.4,,,,,168.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.1,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,7.4,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.4,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,27.4,,,7.1,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.6,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.1,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.8,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,27.0,,,7.2,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.2,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.5,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,29.1,,,7.4,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.7,,,7.4,,,,,189.6,,,,,,,,,,,jatim_2021
+,,,,,,,,27.0,,,7.4,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,27.0,,,7.0,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,25.0,,,7.4,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.6,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.8,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,26.8,,,7.5,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.7,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,27.1,,,7.2,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.4,,,,,227.6,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.0,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,6.4,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.2,,,7.5,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.7,,,6.9,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,6.7,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.4,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,6.9,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,7.7,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.3,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.3,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.2,,,7.1,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.9,,,,,280.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.2,,,7.2,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.5,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.6,,,7.1,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,7.6,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,7.4,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.2,,,7.2,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.5,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.6,,,6.9,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.1,,,7.3,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.3,,,7.7,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,7.4,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.6,,,7.3,,,,,260.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,7.1,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.5,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.5,,,7.2,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,6.7,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.8,,,7.2,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.2,,,6.8,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.6,,,7.0,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,6.7,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,7.2,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.8,,,7.1,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.6,,,6.9,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.8,,,6.5,,,,,244.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,7.0,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,6.8,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.8,,,8.0,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.8,,,7.1,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.1,,,7.8,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.0,,,7.2,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,26.9,,,7.2,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.2,,,7.7,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.2,,,7.7,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.0,,,7.1,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.1,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.1,,,,,299.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.8,,,6.6,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,26.8,,,6.8,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.2,,,7.7,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.7,,,6.9,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.1,,,7.2,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.1,,,6.7,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.7,,,7.5,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,7.0,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.2,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.5,,,7.6,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.8,,,7.4,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.5,,,,,340.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,7.2,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.5,,,7.3,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.1,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.7,,,7.7,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.8,,,7.8,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.5,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.1,,,7.7,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.5,,,7.7,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.7,,,7.5,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.3,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.5,,,7.7,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.2,,,7.3,,,,,304.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.8,,,7.1,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.6,,,6.5,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.7,,,7.2,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.7,,,6.8,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.0,,,6.6,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.7,,,7.0,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.3,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.7,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.3,,,7.0,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.3,,,7.6,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.9,,,7.4,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,8.0,,,,,624.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.8,,,7.1,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.1,,,7.2,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,26.9,,,7.1,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.1,,,7.6,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,7.4,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.7,,,6.4,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.1,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.9,,,7.4,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,32.0,,,7.3,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.7,,,6.8,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.0,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.8,,,7.1,,,,,776.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,6.9,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,6.9,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.0,,,7.2,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.2,,,6.9,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.9,,,7.2,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.6,,,7.1,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.0,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.0,,,6.8,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.4,,,7.0,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.9,,,7.7,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.2,,,7.4,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.6,,,7.1,,,,,612.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,6.9,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,27.8,,,7.4,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,28.4,,,7.5,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,6.7,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,30.4,,,7.0,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,31.1,,,6.9,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,27.3,,,6.9,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,7.1,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,29.7,,,7.7,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,33.4,,,7.0,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,7.0,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,6.8,,,,,718.7,,,,,,,,,,,jatim_2021
+,,,,,,,,27.6,,,7.2,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,26.6,,,7.1,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.4,,,7.5,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.4,,,6.8,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.2,,,7.2,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.1,,,6.6,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.3,,,7.4,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.3,,,6.9,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.0,,,7.2,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.1,,,7.6,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,31.0,,,7.5,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.4,,,,,712.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.0,,,7.1,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,27.2,,,7.3,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.6,,,6.9,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.6,,,6.9,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.9,,,7.2,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.5,,,7.1,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.6,,,7.6,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.3,,,7.1,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.9,,,7.3,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,30.8,,,7.4,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,28.2,,,7.4,,,,,988.0,,,,,,,,,,,jatim_2021
+,,,,,,,,29.0,,,7.4,,,,,988.0,,,,,,,,,,,jatim_2021
+,,sungai,,,,,,26.4,,,7.3,,,,2880.0,2658.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.7,,,7.17,,,,24110.0,22200.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.4,,,7.47,,,,26790.0,24710.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.7,,,7.58,,,,36530.0,33690.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.4,,,6.98,,,,166.0,8231.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.9,,,6.97,,,,3764.0,18130.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.4,,,6.99,,,,413.0,20190.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.7,,,7.0,,,,439.0,21210.0,,,,,,,,,,Krueng Lamnyong,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.0,,,7.43,,,,190.6,175.0,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.2,,,7.56,,,,236.0,217.8,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.8,,,7.25,,,,245.9,226.5,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.4,,,7.2,,,,302.0,278.1,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.7,,,7.11,,,,611.0,564.1,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.0,,,7.74,,,,160.7,80.56,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.0,,,7.5,,,,189.8,95.42,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,31.5,,,7.7,,,,183.9,92.92,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.8,,,7.55,,,,195.7,98.64,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.7,,,7.47,,,,207.6,103.93,,,,,,,,,,Krueng Aceh,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.5,,,7.28,,,,126.4,116.7,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.5,,,7.19,,,,134.9,124.4,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.1,,,7.34,,,,140.6,130.4,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.7,,,7.41,,,,234.0,224.1,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.0,,,7.47,,,,147.3,135.9,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.9,,,6.98,,,,125.5,61.8,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.7,,,6.99,,,,135.3,68.7,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.1,,,7.0,,,,148.5,81.3,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.3,,,7.0,,,,231.0,102.5,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.4,,,7.01,,,,161.8,79.1,,,,,,,,,,Krueng Geumpang,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.1,,,7.48,,,,40.53,20.36,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.9,,,7.64,,,,207.3,104.2,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.2,,,7.77,,,,210.2,105.0,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.5,,,7.32,,,,191.5,96.38,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.9,,,7.26,,,,197.7,99.13,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.7,,,6.98,,,,31.6,29.1,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.4,,,6.37,,,,126.9,106.3,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.0,,,6.21,,,,134.0,92.4,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.1,,,7.11,,,,135.1,90.6,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.4,,,7.35,,,,137.5,98.2,,,,,,,,,,Krueng Peusangan,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.9,,,7.07,,,,267.1,148.0,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.0,,,7.31,,,,275.7,153.0,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.1,,,7.4,,,,305.0,181.0,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.8,,,7.71,,,,315.0,191.0,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.3,,,7.45,,,,291.0,189.0,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.2,,,7.64,,,,251.2,126.8,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.7,,,7.53,,,,246.7,124.6,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.3,,,7.41,,,,248.2,125.2,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.5,,,7.48,,,,246.5,124.4,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.9,,,7.71,,,,311.0,156.6,,,,,,,,,,Krueng Keureuto,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.3,,,7.62,,,,152.8,78.6,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.9,,,7.29,,,,162.9,82.0,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.8,,,6.98,,,,164.6,82.7,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.0,,,6.9,,,,160.6,80.8,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.5,,,6.98,,,,161.4,81.3,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.3,,,7.08,,,,85.2,42.87,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.2,,,7.24,,,,115.7,58.34,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.7,,,7.25,,,,119.8,60.23,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.0,,,8.66,,,,119.5,60.06,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.4,,,7.83,,,,119.3,60.05,,,,,,,,,,Krueng Jambo Ayee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.0,,,8.01,,,,290.6,146.0,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.2,,,7.51,,,,291.7,146.2,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.8,,,7.39,,,,290.3,145.5,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.1,,,7.36,,,,286.1,143.7,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.2,,,7.17,,,,293.5,146.5,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.5,,,7.77,,,,189.2,95.0,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.4,,,7.52,,,,187.1,96.3,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.7,,,7.5,,,,182.1,91.1,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.2,,,7.36,,,,182.1,91.1,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.5,,,7.22,,,,204.0,102.0,,,,,,,,,,Krueng Peureulak,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.9,,,6.33,,,,91.46,46.03,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,31.3,,,6.46,,,,95.56,47.95,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,31.6,,,6.56,,,,91.85,46.23,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,33.1,,,6.47,,,,94.8,47.71,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,32.0,,,6.81,,,,95.99,48.31,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.0,,,7.55,,,,84.88,42.72,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.4,,,7.31,,,,95.7,48.27,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.6,,,7.23,,,,85.71,43.77,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.3,,,7.1,,,,85.57,43.22,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.7,,,7.11,,,,84.82,42.94,,,,,,,,,,Krueng Sabee,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.1,,,6.97,,,,174.0,88.65,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.9,,,6.97,,,,151.8,70.36,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.9,,,6.98,,,,148.1,69.2,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.7,,,6.97,,,,146.7,69.54,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.5,,,6.97,,,,427.0,207.2,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.9,,,7.41,,,,125.5,56.61,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.7,,,7.28,,,,135.3,60.15,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.1,,,7.43,,,,148.5,60.01,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.3,,,7.0,,,,231.0,57.51,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.4,,,6.91,,,,161.8,105.5,,,,,,,,,,Krueng Teunom,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.4,,,7.1,,,,148.4,74.82,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.3,,,6.8,,,,142.7,72.08,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.1,,,6.83,,,,142.1,71.51,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 5; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.9,,,6.17,,,,140.7,70.79,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.0,,,7.65,,,,148.6,76.62,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.1,,,7.34,,,,106.1,53.39,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.9,,,7.32,,,,103.4,52.14,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.7,,,7.49,,,,103.0,51.74,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.9,,,7.54,,,,108.1,54.49,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.9,,,7.2,,,,113.7,57.49,,,,,,,,,,Krueng Woyla,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.8,,,6.95,,,,170.4,159.1,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.6,,,6.96,,,,101.8,94.8,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.4,,,7.0,,,,74.73,69.15,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.4,,,6.89,,,,65.56,60.83,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.6,,,6.94,,,,71.07,66.04,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.7,,,8.17,,,,157.3,7953.0,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.2,,,7.67,,,,130.5,6605.0,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.0,,,7.58,,,,131.8,6610.0,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.0,,,7.5,,,,126.7,6440.0,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.2,,,7.45,,,,111.3,5634.0,,,,,,,,,,Krueng Meureubo,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.1,,,8.12,,,,155.1,78.06,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.4,,,7.49,,,,153.6,77.28,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.9,,,7.48,,,,154.0,77.39,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.3,,,7.19,,,,180.6,91.09,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.9,,,7.13,,,,155.5,78.28,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.1,,,7.61,,,,141.6,71.41,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.1,,,7.26,,,,127.5,64.54,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.2,,,7.14,,,,128.9,65.28,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.3,,,7.15,,,,136.0,68.99,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.0,,,7.12,,,,129.8,66.38,,,,,,,,,,Krueng Tripa,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,23.1,,,7.28,,,,102.6,7.74,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.1,,,7.26,,,,104.0,76.2,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,27.6,,,7.68,,,,106.7,78.3,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.4,,,7.75,,,,108.5,80.2,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.4,,,8.16,,,,109.8,80.5,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,21.6,,,8.36,,,,71.32,36.0,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.5,,,7.67,,,,68.41,34.4,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,23.3,,,7.58,,,,75.27,37.8,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,22.4,,,7.63,,,,73.98,37.2,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.4,,,7.48,,,,74.56,37.5,,,,,,,,,,Krueng Baru,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,20.2,,,6.93,,,,130.8,66.54,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.6,,,7.72,,,,153.8,77.61,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,18.0,,,7.04,,,,242.0,123.0,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,26.5,,,7.59,,,,147.0,75.08,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.4,,,7.06,,,,157.4,79.48,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,24.7,,,7.75,,,,160.0,80.66,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,21.6,,,6.99,,,,136.3,68.57,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,25.5,,,6.98,,,,164.4,83.17,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,18.2,,,6.99,,,,240.6,121.2,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,23.1,,,6.99,,,,194.7,96.5,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,23.2,,,7.0,,,,167.5,86.04,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,23.0,,,7.0,,,,171.7,86.65,,,,,,,,,,Danau Laut Tawar,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.9,,,7.06,,,,569.8,526.4,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,30.8,,,7.14,,,,251.3,234.5,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.3,,,7.07,,,,260.2,240.1,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.7,,,6.88,,,,529.9,489.8,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.0,,,7.09,,,,540.7,498.1,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.6,,,6.96,,,,468.1,242.6,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.7,,,6.99,,,,256.6,126.8,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.3,,,6.97,,,,254.1,124.9,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.1,,,6.97,,,,526.8,242.9,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,29.4,,,6.97,,,,556.3,267.3,,,,,,,,,,Danau Aneuk Laot,"aceh_2020_2021; tahun 2020; ec25_us=DHL sumber, kompensasi suhu tidak diketahui"
+,,sungai,,,,,,28.3,,,8.38,,,,,588.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.1,,,7.34,,,,,53.73,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.2,,,7.56,,,,,52.99,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.2,,,7.35,,,,,61.55,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.8,,,7.62,,,,,401.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.7,,,7.81,,,,,330.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,7.33,,,,,441.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.8,,,8.1,,,,,156.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.1,,,8.8,,,,,149.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.9,,,8.0,,,,,159.2,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.9,,,8.0,,,,,167.7,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.0,,,8.3,,,,,163.3,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.7,,,8.1,,,,,166.7,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.2,,,7.8,,,,,174.3,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.4,,,8.4,,,,,158.1,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.5,,,8.6,,,,,149.7,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,8.5,,,,,214.9,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,39.8,,,8.9,,,,,156.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.3,,,8.2,,,,,154.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.5,,,8.3,,,,,151.5,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,7.9,,,,,144.7,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.9,,,7.8,,,,,152.8,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.5,,,8.1,,,,,156.7,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.9,,,8.3,,,,,193.9,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.76,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.84,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.09,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.14,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.21,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.4,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.43,,,,,693.0,,,,,,,,,,Krueng Arakundo,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.63,,,,,752.0,,,,,,,,,,Krueng Arakundo,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.45,,,,,714.0,,,,,,,,,,Krueng Arakundo,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.4,,,,,745.0,,,,,,,,,,Krueng Bayeun,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.33,,,,,794.0,,,,,,,,,,Krueng Bayeun,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.61,,,,,775.0,,,,,,,,,,Krueng Bayeun,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.4,,,8.34,,,,,450.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.2,,,8.19,,,,,670.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.2,,,8.34,,,,,164.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.2,,,8.33,,,,,128.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.6,,,8.43,,,,,884.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.95,,,,,,,,,,,,,,,Sungai Krueng Raba,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.05,,,,,,,,,,,,,,,Sungai Krueng Keumire,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.45,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.39,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.05,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.62,,,,,,,,,,,,,,,Krueng Keumire,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.85,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.3,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.8,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.78,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.56,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.82,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.7,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.97,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.15,,,,,,,,,,,,,,,Sungai Krueng Pase,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.09,,,,,,,,,,,,,,,Krueng Pase,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.15,,,,,,,,,,,,,,,Krueng Keureuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.28,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.82,,,,,,,,,,,,,,,Sungai Krueng Peuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.25,,,,,,,,,,,,,,,Sungai Luan Tufa Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.29,,,,,,,,,,,,,,,Sungai Luan Tufa Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.34,,,,,,,,,,,,,,,Sungai Luan Tufa Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.38,,,,,,,,,,,,,,,Sungai Salur Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.75,,,,,,,,,,,,,,,Sungai Salur Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.7,,,,,,,,,,,,,,,Sungai Salur Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Sungai Layabaung Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.62,,,,,,,,,,,,,,,Sungai Layabaung Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.62,,,,,,,,,,,,,,,Sungai Layabaung Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.61,,,,,,,,,,,,,,,Sungai Kuala Makmur Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.57,,,,,,,,,,,,,,,Sungai Kuala Makmur Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.28,,,,,,,,,,,,,,,Sungai Kuala Makmur /Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.16,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.16,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.02,,,,,,,,,,,,,,,Sungai Krueng Pase,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.23,,,,,,,,,,,,,,,Krueng Pase,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.33,,,,,,,,,,,,,,,Krueng Keureuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.66,,,,,,,,,,,,,,,Sungai Krueng Peuto,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.3,,,7.74,,,,,64.15,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.4,,,7.83,,,,,64.68,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.3,,,7.66,,,,,64.98,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.1,,,6.76,,,,,77.51,,,,,,,,,,Tripa 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.6,,,7.16,,,,,66.61,,,,,,,,,,Tripa 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.9,,,8.02,,,,,70.92,,,,,,,,,,Tripa 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.8,,,7.24,,,,,74.43,,,,,,,,,,Meureubo 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,7.73,,,,,69.64,,,,,,,,,,Meureubo 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,8.07,,,,,92.81,,,,,,,,,,Meureubo 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,22.5,,,7.11,,,,,102.0,,,,,,,,,,Sungai Krueng Peusangan,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,21.8,,,7.18,,,,,,,,,,,,,,,Sungai Krueng Peusangan,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.4,,,7.52,,,,,75.77,,,,,,,,,,Peureulak 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.5,,,7.88,,,,,79.8,,,,,,,,,,Peureulak 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.6,,,7.72,,,,,84.82,,,,,,,,,,Peureulak 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,22.9,,,7.21,,,,,89.0,,,,,,,,,,Peusangan 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.4,,,7.57,,,,,116.5,,,,,,,,,,Peusangan 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.6,,,7.89,,,,,117.1,,,,,,,,,,Peusangan 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,23.0,,,7.01,,,,,139.8,,,,,,,,,,Peusangan 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,21.8,,,7.12,,,,,52.0,,,,,,,,,,"Sungai Krueng Peusangan Hulu, Desa Suka Tani Kecamatan Juli",aceh_2023_2024; tahun 2023
+,,sungai,,,,,,31.3,,,6.1,,,,,93.7,,,,,,,,,,Geumpang 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,31.7,,,6.51,,,,,85.4,,,,,,,,,,Geumpang 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.4,,,6.71,,,,,97.4,,,,,,,,,,Geumpang 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.3,,,7.21,,,,,93.0,,,,,,,,,,Lawe Alas 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.1,,,7.09,,,,,93.2,,,,,,,,,,Lawe Alas 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,7.02,,,,,90.3,,,,,,,,,,Lawe Alas 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.8,,,6.19,,,,,91.0,,,,,,,,,,Krueng Manyak,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.6,,,6.08,,,,,112.0,,,,,,,,,,Krueng Manyak,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.5,,,7.1,,,,,53.0,,,,,,,,,,Krueng Manyak,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.7,,,6.22,,,,,44.0,,,,,,,,,,Sungai Simpang,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.5,,,6.26,,,,,45.0,,,,,,,,,,Sungai Simpang,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.0,,,6.38,,,,,53.0,,,,,,,,,,Sungai Simpang,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,8.12,,,,,70.5,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,7.52,,,,,87.5,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.0,,,7.77,,,,,88.0,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,8.18,,,,,89.0,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.0,,,8.11,,,,,97.0,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,,,,,,,,,,7.71,,,,,,,,,,,,,,,Sungai Loskala,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.8,,,,,,,,,,,,,,,Sungai Loskala,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.51,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2023
+,,,,,,,,,,,7.34,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.51,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.46,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2023
+,,,,,,,,,,,8.24,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.39,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.19,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.15,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.0,,,8.08,,,,,77.0,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,7.23,,,,,228.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.1,,,7.5,,,,,210.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.0,,,7.21,,,,,205.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,19.0,,,7.54,,,,,72.0,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,7.04,,,,,89.5,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.0,,,8.6,,,,,89.0,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.0,,,8.46,,,,,166.55,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.5,,,7.08,,,,,,,,,,,,,,,Sungai Singgersing,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.5,,,6.97,,,,,,,,,,,,,,,Sungai Longkib,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.5,,,7.28,,,,,,,,,,,,,,,Sungai Pelayangan,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.4,,,7.73,,,,,,,,,,,,,,,Sungai Lae,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.5,,,7.5,,,,,167.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.7,,,7.6,,,,,164.8,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.8,,,7.5,,,,,165.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.4,,,8.2,,,,,162.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.1,,,7.6,,,,,167.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.5,,,7.9,,,,,168.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,7.7,,,,,164.7,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.6,,,7.6,,,,,198.8,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.2,,,8.0,,,,,121.0,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.1,,,8.1,,,,,170.0,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,8.0,,,,,162.4,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.3,,,7.9,,,,,165.2,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.4,,,8.1,,,,,170.1,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.1,,,7.3,,,,,152.3,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.3,,,7.4,,,,,173.7,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.5,,,8.2,,,,,337.6,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.4,,,7.8,,,,,104.9,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.8,,,7.78,,,,,171.8,,,,,,,,,,Krueng Pancu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.9,,,7.96,,,,,4.06,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.0,,,8.05,,,,,167.35,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2023
+,,danau,,,,,,27.9,,,8.04,,,,,180.4,,,,,,,,,,Danau Aneuk Laot,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.51,,,,,,,,,,,,,,,Krueng Susoh (Hulu),aceh_2023_2024; tahun 2023
+,,danau,,,,,,28.1,,,8.22,,,,,106.45,,,,,,,,,,Danau Aneuk Laot,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.1,,,7.77,,,,,225.7,,,,,,,,,,Krueng Pancu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.11,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.33,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.19,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.92,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.81,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.81,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.37,,,,,170.5,,,,,,,,,,Sungai Beuracan-Pangwa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.53,,,,,154.9,,,,,,,,,,Sungai Beuracan-Pangwa,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.21,,,,,123.3,,,,,,,,,,Krueng Meureudu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.48,,,,,123.7,,,,,,,,,,KRUENG MEUREUDU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.5,,,7.97,,,,,112.0,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2023
+,,danau,,,,,,30.5,,,7.89,,,,,103.6,,,,,,,,,,Danau Aneuk Laot,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.6,,,8.01,,,,,117.5,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.0,,,7.81,,,,,123.8,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2023
+,,danau,,,,,,29.9,,,7.77,,,,,99.89,,,,,,,,,,Danau Aneuk Laot,aceh_2023_2024; tahun 2023
+,,,,,,,,,,,8.6,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.5,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.12,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2023
+,,,,,,,,,,,8.3,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.96,,,,,,,,,,,,,,,Sungai Los kala,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.99,,,,,,,,,,,,,,,Sungai Loskala,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.83,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.2,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.37,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.31,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.1,,,,,103.6,,,,,,,,,,Sungai Krueng Jeulanga,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,6.15,,,,,108.8,,,,,,,,,,Sungai Krueng Jeulanga,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.7,,,7.71,,,,,63.94,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,61.34,,,8.11,,,,,25.7,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.7,,,8.25,,,,,60.88,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.2,,,6.72,,,,,133.0,,,,,,,,,,Peureulak 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.4,,,6.92,,,,,149.0,,,,,,,,,,Peureulak 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.4,,,7.26,,,,,155.0,,,,,,,,,,Peureulak 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.4,,,6.87,,,,,78.0,,,,,,,,,,Tripa 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.0,,,6.98,,,,,77.0,,,,,,,,,,Tripa 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.2,,,6.81,,,,,80.0,,,,,,,,,,Tripa 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.1,,,6.69,,,,,186.0,,,,,,,,,,Geumpang 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.8,,,6.59,,,,,182.0,,,,,,,,,,Geumpang 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.1,,,4.86,,,,,162.0,,,,,,,,,,Geumpang 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.9,,,7.12,,,,,132.6,,,,,,,,,,Peusangan 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.6,,,8.01,,,,,125.0,,,,,,,,,,Peusangan 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.1,,,7.33,,,,,134.5,,,,,,,,,,Peusangan 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.7,,,7.58,,,,,96.0,,,,,,,,,,Lawe Alas 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,23.7,,,7.98,,,,,95.3,,,,,,,,,,Lawe Alas 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,23.2,,,7.4,,,,,94.6,,,,,,,,,,Lawe Alas 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.4,,,6.87,,,,,84.0,,,,,,,,,,Meureubo 3,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.8,,,7.02,,,,,62.0,,,,,,,,,,Meureubo 2,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,23.5,,,6.98,,,,,73.0,,,,,,,,,,Meureubo 1,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.25,,,,,,,,,,,,,,,Krueng Susoh (Tengah),aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.7,,,7.6,,,,,151.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.0,,,7.8,,,,,144.8,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.7,,,7.7,,,,,143.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.7,,,7.6,,,,,144.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,31.2,,,7.6,,,,,143.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.7,,,7.7,,,,,136.3,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.6,,,8.4,,,,,148.8,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,31.6,,,8.1,,,,,162.1,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.0,,,8.4,,,,,109.5,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,24.2,,,8.3,,,,,109.8,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.6,,,8.4,,,,,172.2,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.1,,,8.0,,,,,151.6,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.71,,,,,,,,,,,,,,,Sungai Kuala Makmur /Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.33,,,,,,,,,,,,,,,Sungai Kuala Makmur Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.58,,,,,,,,,,,,,,,Sungai Kuala Makmur Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.69,,,,,,,,,,,,,,,Sungai Layabaung Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.79,,,,,,,,,,,,,,,Sungai Layabaung Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.85,,,,,,,,,,,,,,,Sungai Layabaung Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.32,,,,,,,,,,,,,,,Sungai Salur Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.74,,,,,,,,,,,,,,,Sungai Salur Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.02,,,,,,,,,,,,,,,Sungai Salur Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.07,,,,,,,,,,,,,,,Sungai Luan Tufa Hilir,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.3,,,,,,,,,,,,,,,Sungai Luan Tufa Tengah,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.82,,,,,,,,,,,,,,,Sungai Luan Tufa Hulu,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,25.2,,,8.3,,,,,255.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.7,,,7.6,,,,,148.4,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.1,,,7.3,,,,,150.4,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.1,,,6.9,,,,,245.0,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.6,,,8.5,,,,,192.8,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.15,,,,,53.2,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,7.47,,,,,58.07,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,,,,8.96,,,,,66.94,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.6,,,8.32,,,,,20.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.2,,,8.26,,,,,198.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.8,,,8.56,,,,,186.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.9,,,8.4,,,,,145.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.1,,,8.38,,,,,162.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,27.2,,,7.99,,,,,152.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,31.5,,,6.95,,,,,69.0,,,,,,,,,,Krueng Manyak,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,30.5,,,7.23,,,,,58.0,,,,,,,,,,Krueng Manyak,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.2,,,6.9,,,,,51.0,,,,,,,,,,Krueng Manyak,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.8,,,7.6,,,,,32.0,,,,,,,,,,Sungai Simpang,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,28.0,,,7.71,,,,,77.0,,,,,,,,,,Sungai Simpang,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,26.8,,,7.87,,,,,56.0,,,,,,,,,,Sungai Simpang,aceh_2023_2024; tahun 2023
+,,sungai,,,,,,29.0,,,7.62,,,,,401.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,7.45,,,,,339.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,7.33,,,,,442.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,7.38,,,,,508.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.1,,,7.45,,,,,458.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,7.08,,,,,640.0,,,,,,,,,,Krueng Langsa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,8.5,,,,,230.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.6,,,8.85,,,,,220.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.6,,,8.95,,,,,245.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.6,,,7.45,,,,,208.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.4,,,8.16,,,,,168.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,8.66,,,,,122.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,7.6,,,,,155.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,7.6,,,,,159.6,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.1,,,7.7,,,,,156.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,7.5,,,,,156.4,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.3,,,7.6,,,,,126.4,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.7,,,7.2,,,,,104.2,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,7.8,,,,,108.8,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.6,,,7.3,,,,,107.4,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,7.7,,,,,100.6,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.6,,,7.9,,,,,106.8,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.6,,,7.3,,,,,159.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.7,,,7.4,,,,,159.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.6,,,7.3,,,,,169.8,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,7.1,,,,,165.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.1,,,7.2,,,,,170.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.1,,,7.2,,,,,169.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.9,,,7.3,,,,,151.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.25,,,,,49.0,,,,,,,,,,Sungai Batee Iliek,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.01,,,,,97.0,,,,,,,,,,Sungai Batee Iliek,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.22,,,,,61.0,,,,,,,,,,Sungai Peudada,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.14,,,,,89.0,,,,,,,,,,Sungai Peudada,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.9,,,8.06,,,,,188.0,,,,,,,,,,Meureubo 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.6,,,8.06,,,,,152.0,,,,,,,,,,Meureubo 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.8,,,7.62,,,,,118.0,,,,,,,,,,Meureubo 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.1,,,8.1,,,,,155.0,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.3,,,8.04,,,,,144.0,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.3,,,8.01,,,,,152.0,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.7,,,8.02,,,,,156.0,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,7.94,,,,,188.0,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,7.93,,,,,179.0,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.0,,,7.74,,,,,178.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,7.82,,,,,212.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.0,,,8.22,,,,,133.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.14,,,,,190.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.0,,,7.16,,,,,133.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.0,,,7.1,,,,,126.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,23.0,,,7.69,,,,,110.5,,,,,,,,,,Weh Toweren,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,23.0,,,7.67,,,,,128.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.0,,,7.29,,,,,113.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.0,,,7.04,,,,,111.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,6.97,,,,,101.5,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,21.0,,,7.91,,,,,80.5,,,,,,,,,,Weh Kenawat,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.0,,,7.09,,,,,90.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,7.66,,,,,98.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.0,,,7.29,,,,,101.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,7.57,,,,,93.0,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.16,,,,,56.0,,,,,,,,,,"Sungai Krueng Peusangan Hulu, Desa Suka Tani Kecamatan Juli",aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.07,,,,,98.0,,,,,,,,,,Sungai Krueng Peusangan,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.0,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.0,,,,,,,,,,,,,,,Sungai Agusen,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.9,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.8,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.5,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.7,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.1,,,7.06,,,,,87.38,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.0,,,6.99,,,,,92.42,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.8,,,6.94,,,,,80.21,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.5,,,7.85,,,,,,,,,,,,,,,Peusangan 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.0,,,7.7,,,,,,,,,,,,,,,Peusangan 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.2,,,7.87,,,,,,,,,,,,,,,Peusangan 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.5,,,6.57,,,,,,,,,,,,,,,Tripa 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.5,,,6.63,,,,,,,,,,,,,,,Tripa 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.0,,,6.485,,,,,,,,,,,,,,,Tripa 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.64,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.37,,,,,,,,,,,,,,,Krueng Raba,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.48,,,,,,,,,,,,,,,Krueng Raba,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.58,,,,,,,,,,,,,,,Krueng Raba,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.77,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.51,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.54,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.23,,,,,,,,,,,,,,,Krueng Keumire,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.18,,,,,,,,,,,,,,,Krueng Keumire,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.17,,,,,,,,,,,,,,,Krueng Keumire,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.96,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.26,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.44,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.68,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.71,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.41,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.37,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.42,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.4,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.35,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.52,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.9,,,7.77,,,,,114.5,,,,,,,,,,Krueng Bayeun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.7,,,7.86,,,,,120.0,,,,,,,,,,Krueng Bayeun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.5,,,8.02,,,,,135.0,,,,,,,,,,Krueng Bayeun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.2,,,8.05,,,,,128.0,,,,,,,,,,Krueng Arakundo,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.9,,,8.18,,,,,148.0,,,,,,,,,,Krueng Arakundo,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.3,,,8.23,,,,,172.0,,,,,,,,,,Krueng Arakundo,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Sungai Cinendang,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.47,,,,,,,,,,,,,,,Sungai Soraya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.52,,,,,,,,,,,,,,,Sungai Cinendang,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.55,,,,,,,,,,,,,,,Sungai Singkil,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.73,,,,,,,,,,,,,,,Sungai Singkil,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.1,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.0,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.4,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.9,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.9,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.1,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.9,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.7,,,,,,,,,,,,,,,Sungai Loskala,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.0,,,,,,,,,,,,,,,Sungai Loskala,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,8.07,,,,,143.835,,,,,,,,,,Krueng A.S.Pinang,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.1,,,7.82,,,,,73.915,,,,,,,,,,Krueng Susoh (Hulu),aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.5,,,8.12,,,,,149.0,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.64,,,,,199.0,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.7,,,7.96,,,,,353.0,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,32.6,,,7.62,,,,,189.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,7.65,,,,,262.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.5,,,7.85,,,,,183.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.42,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.51,,,,,,,,,,,,,,,Sungai Krueng Pase,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.54,,,,,,,,,,,,,,,Krueng Pase,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.66,,,,,,,,,,,,,,,Krueng Keureuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.38,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.39,,,,,,,,,,,,,,,Sungai Krueng Peuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.0,,,7.75,,,,,187.0,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.2,,,8.37,,,,,,,,,,,,,,,Geumpang 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,8.42,,,,,,,,,,,,,,,Geumpang 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,8.4,,,,,,,,,,,,,,,Geumpang 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.9,,,7.61,,,,,,,,,,,,,,,Lawe Alas 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,7.54,,,,,,,,,,,,,,,Lawe Alas 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.1,,,8.57,,,,,,,,,,,,,,,Lawe Alas 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,7.2,,,,,239.0,,,,,,,,,,Krueng Pancu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,7.3,,,,,133.3,,,,,,,,,,Sungai Krueng Raya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.6,,,7.24,,,,,233.45,,,,,,,,,,Sungai Mata Ie Anoi Itam,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,6.9,,,,,113.0,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.3,,,7.07,,,,,0.0024,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,7.32,,,,,120.3,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.57,,,,,,,,,,,,,,,Sungai Kuala Makmur /Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.49,,,,,,,,,,,,,,,Sungai Kuala Makmur Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.52,,,,,,,,,,,,,,,Sungai Kuala Makmur Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.83,,,,,,,,,,,,,,,Sungai Layabaung Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.94,,,,,,,,,,,,,,,Sungai Layabaung Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.29,,,,,,,,,,,,,,,Sungai Layabaung Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.48,,,,,,,,,,,,,,,Sungai Salur Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.98,,,,,,,,,,,,,,,Sungai Salur Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.03,,,,,,,,,,,,,,,Sungai Salur Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.05,,,,,,,,,,,,,,,Sungai Luan Tufa Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.03,,,,,,,,,,,,,,,Sungai Luan Tufa Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.12,,,,,,,,,,,,,,,Sungai Luan Tufa Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,5.55,,,,,,,,,,,,,,,Sungai Longkib,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.53,,,,,,,,,,,,,,,Sungai Krueng Pase,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.51,,,,,,,,,,,,,,,Krueng Pase,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.65,,,,,,,,,,,,,,,Krueng Keureuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.58,,,,,,,,,,,,,,,Sungai Krueng Keureuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.77,,,,,,,,,,,,,,,Sungai Krueng Peuto,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.3,,,,,,,,,,,,,,,Sungai Agusen,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.7,,,6.47,,,,,59.0,,,,,,,,,,Sungai Kuso,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.25,,,6.78,,,,,54.0,,,,,,,,,,Sungai Kuso,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.29,,,6.66,,,,,50.0,,,,,,,,,,Sungai Kuso,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.96,,,6.3,,,,,72.0,,,,,,,,,,Sungai Tenggulun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.79,,,6.59,,,,,69.0,,,,,,,,,,Sungai Tenggulun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.99,,,6.88,,,,,49.0,,,,,,,,,,Sungai Tenggulun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.84,,,,,80.0,,,,,,,,,,Sungai Pelayangan,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,8.1,,,,,154.8,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.0,,,7.7,,,,,145.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,7.6,,,,,152.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.3,,,7.9,,,,,145.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,7.7,,,,,145.2,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,8.3,,,,,162.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,7.4,,,,,147.2,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.7,,,8.1,,,,,195.6,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.6,,,7.0,,,,,105.4,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,7.8,,,,,116.0,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,7.7,,,,,152.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.1,,,7.8,,,,,153.2,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,7.6,,,,,150.6,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.1,,,8.0,,,,,149.8,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.4,,,8.0,,,,,146.4,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.4,,,,,1400.0,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.6,,,8.5,,,,,194.8,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.2,,,6.1,,,,,406.0,,,,,,,,,,Sungai Singgersing,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.11,,,,,172.0,,,,,,,,,,Meureubo 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.01,,,,,166.0,,,,,,,,,,Meureubo 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,7.89,,,,,129.0,,,,,,,,,,Meureubo 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.7,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.4,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,-,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.4,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.5,,,,,,,,,,,,,,,Krueng Tripa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.5,,,,,,,,,,,,,,,Sungai Lawe Alas,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.9,,,,,,,,,,,,,,,Sungai Lawe Bulan,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.0,,,,,,,,,,,,,,,Sungai Lawe Bulan,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.3,,,,,,,,,,,,,,,Sungai Lawe Bulan,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.1,,,,,,,,,,,,,,,Sungai Lawe Alas,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.1,,,,,,,,,,,,,,,Sungai Lawe Alas,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.0,,,7.4,,,,,270.0,,,,,,,,,,Sungai Lae,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.0,,,,,,,,,,,,,,,Krueng Raba,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.98,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.95,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.94,,,,,,,,,,,,,,,Krueng Raba,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.91,,,,,,,,,,,,,,,Krueng Raba,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.08,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.01,,,,,,,,,,,,,,,Krueng Keumire,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.87,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.31,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.09,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.02,,,,,149.0,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.21,,,,,136.0,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.0,,,8.05,,,,,162.0,,,,,,,,,,KREUNG WOYLA,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.4,,,,,,,,,,,,,,,Sungai Loskala,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.3,,,,,,,,,,,,,,,Sungai Los kala,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.5,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.3,,,,,,,,,,,,,,,Sungai Alue Raya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.5,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Sungai Ujong Pacu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.1,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.2,,,,,,,,,,,,,,,Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.9,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.3,,,,,,,,,,,,,,,Sungai Krueng Cunda,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.79,,,,,319.0,,,,,,,,,,Sungai Beuracan-Pangwa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.73,,,,,267.0,,,,,,,,,,Sungai Beuracan-Pangwa,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.66,,,,,450.0,,,,,,,,,,Sungai Krueng Meureudu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.58,,,,,411.0,,,,,,,,,,Sungai Krueng Meureudu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.68,,,,,364.0,,,,,,,,,,Sungai Krueng Jeulanga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,6.84,,,,,377.0,,,,,,,,,,Sungai Krueng Jeulanga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.98,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.11,,,,,,,,,,,,,,,Krueng Daroy,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.96,,,,,,,,,,,,,,,Sungai Krueng Keumire,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.81,,,,,,,,,,,,,,,Krueng Keumire,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.74,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.05,,,,,,,,,,,,,,,Krueng Terebeh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.23,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.33,,,,,,,,,,,,,,,Krueng Buga,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.19,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,8.2,,,,,,,,,,,,,,,Krueng Inong,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.95,,,,,,,,,,,,,,,Krueng Aceh,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.9,,,8.29,,,,,,,,,,,,,,,Peusangan 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.3,,,7.11,,,,,,,,,,,,,,,Peusangan 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.5,,,7.15,,,,,,,,,,,,,,,Peusangan 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.0,,,7.06,,,,,,,,,,,,,,,Tripa 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.0,,,7.03,,,,,,,,,,,,,,,Tripa 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.0,,,7.12,,,,,,,,,,,,,,,Tripa 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,25.0,,,6.4,,,,,,,,,,,,,,,Lawe Alas 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,24.0,,,6.8,,,,,,,,,,,,,,,Lawe Alas 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,23.2,,,6.4,,,,,,,,,,,,,,,Lawe Alas 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.2,,,7.26,,,,,,,,,,,,,,,Geumpang 3,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.1,,,6.4,,,,,,,,,,,,,,,Geumpang 2,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.6,,,7.23,,,,,,,,,,,,,,,Geumpang 1,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.2,,,7.96,,,,,159.2,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.1,,,7.2,,,,,244.1,,,,,,,,,,Krueng Pancu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.1,,,7.26,,,,,90.32,,,,,,,,,,Sungai Krueng Raya,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.0,,,7.5,,,,,223.7,,,,,,,,,,Sungai Mata Ie Anoi Itam,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.6,,,7.91,,,,,167.05,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.8,,,7.83,,,,,159.75,,,,,,,,,,Sungai Pria Laot,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.6,,,8.6,,,,,146.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,8.6,,,,,166.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.2,,,8.2,,,,,148.0,,,,,,,,,,Krueng Baroe,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,8.5,,,,,348.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,8.5,,,,,174.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.8,,,8.8,,,,,174.0,,,,,,,,,,Krueng Tiro,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.6,,,8.11,,,,,54.87,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.6,,,7.96,,,,,54.22,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,26.6,,,8.05,,,,,60.06,,,,,,,,,,Krueng Teunom,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.26,,,6.4,,,,,62.0,,,,,,,,,,Sungai Kuso,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.67,,,6.5,,,,,52.0,,,,,,,,,,Sungai Kuso,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.17,,,6.34,,,,,54.0,,,,,,,,,,Sungai Kuso,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.22,,,7.48,,,,,89.0,,,,,,,,,,Sungai Tenggulun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.1,,,6.84,,,,,72.0,,,,,,,,,,Sungai Tenggulun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.31,,,6.53,,,,,56.0,,,,,,,,,,Sungai Tenggulun,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.61,,,,,,,,,,,,,,,Sungai Kuala Makmur /Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.58,,,,,,,,,,,,,,,Sungai Kuala Makmur Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.65,,,,,,,,,,,,,,,Sungai Kuala Makmur Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.6,,,,,,,,,,,,,,,Sungai Layabaung Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.5,,,,,,,,,,,,,,,Sungai Layabaung Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.53,,,,,,,,,,,,,,,Sungai Layabaung Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.47,,,,,,,,,,,,,,,Sungai Salur Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.49,,,,,,,,,,,,,,,Sungai Salur Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.8,,,,,,,,,,,,,,,Sungai Salur Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.74,,,,,,,,,,,,,,,Sungai Luan Tufa Hilir,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.76,,,,,,,,,,,,,,,Sungai Luan Tufa Tengah,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.74,,,,,,,,,,,,,,,Sungai Luan Tufa Hulu,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.2,,,6.8,,,,,193.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,27.0,,,7.3,,,,,132.2,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.4,,,7.5,,,,,150.4,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,6.8,,,,,202.8,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.5,,,6.9,,,,,201.0,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,32.8,,,7.6,,,,,194.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.2,,,7.7,,,,,190.6,,,,,,,,,,KRUENG TAMIANG,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.2,,,6.7,,,,,200.4,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.4,,,7.3,,,,,137.2,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,30.2,,,8.2,,,,,141.8,,,,,,,,,,KRUENG BAROE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.4,,,7.2,,,,,176.8,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.7,,,6.9,,,,,135.0,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.9,,,7.8,,,,,163.2,,,,,,,,,,KRUENG BARU,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.4,,,7.2,,,,,125.86,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,28.9,,,7.1,,,,,162.6,,,,,,,,,,KRUENG SABEE,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,29.5,,,7.2,,,,,135.0,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,31.6,,,7.8,,,,,103.8,,,,,,,,,,KRUENG ACEH,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.87,,,,,,,,,,,,,,,Krueng A.S.Pinang,aceh_2023_2024; tahun 2024
+,,sungai,,,,,,,,,7.36,,,,,,,,,,,,,,,Krueng Susoh (Hulu),aceh_2023_2024; tahun 2024

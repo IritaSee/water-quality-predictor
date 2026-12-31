@@ -1,0 +1,72 @@
+{
+  "fitur": [
+    "ph",
+    "suhu_c",
+    "ec25_us"
+  ],
+  "ambang": 4.0,
+  "beruntun": 3,
+  "jumlah_data": 1197,
+  "baseline": {
+    "keran": {
+      "ph": {
+        "median": 10.11,
+        "sebaran": 0.3
+      },
+      "suhu_c": {
+        "median": 25.94,
+        "sebaran": 1.0
+      },
+      "ec25_us": {
+        "median": 1804.85,
+        "sebaran": 100.0
+      },
+      "ec_jenuh": false
+    },
+    "laut_pekat": {
+      "ph": {
+        "median": 8.305,
+        "sebaran": 0.3
+      },
+      "suhu_c": {
+        "median": 24.13,
+        "sebaran": 1.0
+      },
+      "ec25_us": {
+        "median": 2316.5,
+        "sebaran": 100.0
+      },
+      "ec_jenuh": true
+    },
+    "laut_standar": {
+      "ph": {
+        "median": 8.56,
+        "sebaran": 0.3
+      },
+      "suhu_c": {
+        "median": 23.75,
+        "sebaran": 1.0
+      },
+      "ec25_us": {
+        "median": 2350.0,
+        "sebaran": 100.0
+      },
+      "ec_jenuh": true
+    },
+    "sungai_ikan": {
+      "ph": {
+        "median": 7.5,
+        "sebaran": 0.3
+      },
+      "suhu_c": {
+        "median": 23.44,
+        "sebaran": 1.0
+      },
+      "ec25_us": {
+        "median": 2294.0,
+        "sebaran": 100.0
+      },
+      "ec_jenuh": false
+    }
+  }
+}
