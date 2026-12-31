@@ -1,0 +1,81 @@
+kelas,uji,model,akurasi,balanced_acc,f1_macro,auc
+2,acak_5fold,Tebak mayoritas,0.549,0.5,0.355,0.5
+2,daerah_baru:aceh_2020_2021,Tebak mayoritas,0.56,0.5,0.359,0.5
+2,daerah_baru:aceh_2023_2024,Tebak mayoritas,0.226,0.5,0.185,0.5
+2,daerah_baru:jatim_2021,Tebak mayoritas,0.009,0.5,0.009,0.5
+2,acak_5fold,Logistic Regression,0.656,0.644,0.643,0.692
+2,daerah_baru:aceh_2020_2021,Logistic Regression,0.533,0.569,0.508,0.643
+2,daerah_baru:aceh_2023_2024,Logistic Regression,0.274,0.531,0.25,0.508
+2,daerah_baru:jatim_2021,Logistic Regression,0.009,0.5,0.009,0.344
+2,acak_5fold,Naive Bayes,0.486,0.532,0.381,0.748
+2,daerah_baru:aceh_2020_2021,Naive Bayes,0.533,0.572,0.501,0.611
+2,daerah_baru:aceh_2023_2024,Naive Bayes,0.493,0.514,0.461,0.541
+2,daerah_baru:jatim_2021,Naive Bayes,0.009,0.5,0.009,0.754
+2,acak_5fold,KNN,0.634,0.63,0.63,0.68
+2,daerah_baru:aceh_2020_2021,KNN,0.567,0.566,0.564,0.586
+2,daerah_baru:aceh_2023_2024,KNN,0.277,0.464,0.271,0.461
+2,daerah_baru:jatim_2021,KNN,0.282,0.39,0.224,0.553
+2,acak_5fold,SVM (RBF),0.688,0.676,0.675,0.742
+2,daerah_baru:aceh_2020_2021,SVM (RBF),0.527,0.553,0.515,0.553
+2,daerah_baru:aceh_2023_2024,SVM (RBF),0.274,0.525,0.251,0.525
+2,daerah_baru:jatim_2021,SVM (RBF),0.009,0.5,0.009,0.704
+2,acak_5fold,Decision Tree,0.7,0.694,0.695,0.694
+2,daerah_baru:aceh_2020_2021,Decision Tree,0.513,0.527,0.512,0.527
+2,daerah_baru:aceh_2023_2024,Decision Tree,0.395,0.541,0.395,0.541
+2,daerah_baru:jatim_2021,Decision Tree,0.474,0.735,0.337,0.735
+2,acak_5fold,Random Forest,0.73,0.727,0.727,0.811
+2,daerah_baru:aceh_2020_2021,Random Forest,0.52,0.541,0.514,0.567
+2,daerah_baru:aceh_2023_2024,Random Forest,0.318,0.496,0.316,0.542
+2,daerah_baru:jatim_2021,Random Forest,0.423,0.709,0.31,0.95
+2,acak_5fold,Extra Trees,0.702,0.698,0.698,0.784
+2,daerah_baru:aceh_2020_2021,Extra Trees,0.533,0.551,0.53,0.568
+2,daerah_baru:aceh_2023_2024,Extra Trees,0.311,0.497,0.308,0.514
+2,daerah_baru:jatim_2021,Extra Trees,0.413,0.704,0.305,0.917
+2,acak_5fold,Gradient Boosting,0.741,0.74,0.739,0.826
+2,daerah_baru:aceh_2020_2021,Gradient Boosting,0.587,0.61,0.581,0.604
+2,daerah_baru:aceh_2023_2024,Gradient Boosting,0.348,0.542,0.346,0.535
+2,daerah_baru:jatim_2021,Gradient Boosting,0.371,0.682,0.282,0.771
+2,acak_5fold,Neural Net (MLP),0.705,0.7,0.7,0.786
+2,daerah_baru:aceh_2020_2021,Neural Net (MLP),0.56,0.57,0.56,0.584
+2,daerah_baru:aceh_2023_2024,Neural Net (MLP),0.331,0.541,0.326,0.534
+2,daerah_baru:jatim_2021,Neural Net (MLP),0.085,0.538,0.081,0.614
+3,acak_5fold,Tebak mayoritas,0.653,0.5,0.395,0.5
+3,daerah_baru:aceh_2020_2021,Tebak mayoritas,0.76,0.5,0.432,0.5
+3,daerah_baru:aceh_2023_2024,Tebak mayoritas,0.044,0.5,0.042,0.5
+3,daerah_baru:jatim_2021,Tebak mayoritas,0.155,0.5,0.134,0.5
+3,acak_5fold,Logistic Regression,0.649,0.533,0.498,0.69
+3,daerah_baru:aceh_2020_2021,Logistic Regression,0.793,0.626,0.645,0.739
+3,daerah_baru:aceh_2023_2024,Logistic Regression,0.277,0.438,0.239,0.332
+3,daerah_baru:jatim_2021,Logistic Regression,0.155,0.5,0.134,0.619
+3,acak_5fold,Naive Bayes,0.658,0.513,0.429,0.738
+3,daerah_baru:aceh_2020_2021,Naive Bayes,0.787,0.622,0.639,0.634
+3,daerah_baru:aceh_2023_2024,Naive Bayes,0.649,0.413,0.411,0.406
+3,daerah_baru:jatim_2021,Naive Bayes,0.155,0.5,0.134,0.648
+3,acak_5fold,KNN,0.701,0.642,0.646,0.723
+3,daerah_baru:aceh_2020_2021,KNN,0.673,0.643,0.614,0.665
+3,daerah_baru:aceh_2023_2024,KNN,0.476,0.396,0.344,0.376
+3,daerah_baru:jatim_2021,KNN,0.164,0.506,0.146,0.54
+3,acak_5fold,SVM (RBF),0.742,0.635,0.632,0.795
+3,daerah_baru:aceh_2020_2021,SVM (RBF),0.733,0.511,0.486,0.607
+3,daerah_baru:aceh_2023_2024,SVM (RBF),0.28,0.44,0.242,0.373
+3,daerah_baru:jatim_2021,SVM (RBF),0.155,0.5,0.134,0.623
+3,acak_5fold,Decision Tree,0.804,0.786,0.784,0.785
+3,daerah_baru:aceh_2020_2021,Decision Tree,0.66,0.529,0.529,0.529
+3,daerah_baru:aceh_2023_2024,Decision Tree,0.439,0.523,0.342,0.523
+3,daerah_baru:jatim_2021,Decision Tree,0.296,0.583,0.296,0.583
+3,acak_5fold,Random Forest,0.829,0.8,0.806,0.884
+3,daerah_baru:aceh_2020_2021,Random Forest,0.7,0.565,0.568,0.644
+3,daerah_baru:aceh_2023_2024,Random Forest,0.439,0.45,0.333,0.403
+3,daerah_baru:jatim_2021,Random Forest,0.216,0.536,0.209,0.615
+3,acak_5fold,Extra Trees,0.807,0.773,0.78,0.852
+3,daerah_baru:aceh_2020_2021,Extra Trees,0.713,0.583,0.587,0.638
+3,daerah_baru:aceh_2023_2024,Extra Trees,0.547,0.36,0.367,0.319
+3,daerah_baru:jatim_2021,Extra Trees,0.16,0.478,0.145,0.553
+3,acak_5fold,Gradient Boosting,0.859,0.832,0.84,0.899
+3,daerah_baru:aceh_2020_2021,Gradient Boosting,0.733,0.577,0.583,0.632
+3,daerah_baru:aceh_2023_2024,Gradient Boosting,0.355,0.479,0.291,0.522
+3,daerah_baru:jatim_2021,Gradient Boosting,0.155,0.5,0.134,0.588
+3,acak_5fold,Neural Net (MLP),0.771,0.714,0.725,0.831
+3,daerah_baru:aceh_2020_2021,Neural Net (MLP),0.713,0.621,0.618,0.675
+3,daerah_baru:aceh_2023_2024,Neural Net (MLP),0.537,0.428,0.374,0.457
+3,daerah_baru:jatim_2021,Neural Net (MLP),0.155,0.5,0.134,0.643
